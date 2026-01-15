@@ -1,0 +1,76 @@
+Loading data...
+Data Loaded: (2071700, 6)
+Date Range: 2025-03-01 00:00:00 to 2025-12-29 00:00:00
+
+--- 1. DEMOGRAPHIC PATTERNS ---
+Total Updates (Age 5-17): 4863424
+Total Updates (Age 17+): 44431763
+Ratio (5-17 : 17+): 0.11
+
+Top 5 States by Volume:
+                demo_age_5_17  ...  ratio_5_17
+state                          ...            
+Uttar Pradesh          790308  ...    0.092517
+Maharashtra            273322  ...    0.054074
+Bihar                  380023  ...    0.078935
+West Bengal            242549  ...    0.062639
+Madhya Pradesh         407098  ...    0.139755
+
+[5 rows x 4 columns]
+
+--- 2. TEMPORAL TRENDS ---
+
+First 5 days activity:
+            demo_age_5_17  demo_age_17_
+date                                   
+2025-03-01         976095      10171463
+2025-04-01         198744       1316928
+2025-05-01         204893       1361394
+2025-06-01         197767       1487795
+2025-07-01         288449       1932266
+
+Monthly Activity:
+            demo_age_5_17  demo_age_17_
+date                                   
+2025-03-31         976095      10171463
+2025-04-30         198744       1316928
+2025-05-31         204893       1361394
+2025-06-30         197767       1487795
+2025-07-31         288449       1932266
+2025-08-31              0             0
+2025-09-30         770788       6553272
+2025-10-31         479232       4531734
+2025-11-30         821273       8566328
+2025-12-31         926183       8510583
+
+--- 3. ANOMALY DETECTION ---
+Mean Activity per Pincode/Day: 23.79, Std: 138.20
+Number of outlier records (>4 sigma): 9850
+
+Top 5 Extreme Activity Records:
+              date  ...  total
+1903790 2025-06-01  ...  16942
+1159562 2025-06-01  ...  16942
+4136    2025-07-01  ...  16130
+742063  2025-04-01  ...  16094
+414591  2025-04-01  ...  16094
+
+[5 rows x 5 columns]
+Number of records with ZERO activity: 2139
+
+Pincodes with very low average activity (<0.1/day): 6
+Top 5 Districts with most low-activity pincodes:
+district
+Samastipur        1
+Leh (ladakh)      1
+Chikkamagaluru    1
+Kolar             1
+Sambalpur         1
+Name: count, dtype: int64
+
+Correlation between Age Groups:
+               demo_age_5_17  demo_age_17_
+demo_age_5_17       1.000000      0.854358
+demo_age_17_        0.854358      1.000000
+
+Analysis Complete. Artifacts saved to 'analysis_outputs/'.

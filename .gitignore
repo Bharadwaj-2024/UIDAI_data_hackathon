@@ -1,0 +1,15 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (Too large for git history usually, but keeping if <100MB)
+# api_data_aadhar_demographic_merged.csv
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

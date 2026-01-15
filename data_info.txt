@@ -1,0 +1,30 @@
+--- COLUMNS ---
+['date', 'state', 'district', 'pincode', 'demo_age_5_17', 'demo_age_17_']
+
+--- DTYPES ---
+date             object
+state            object
+district         object
+pincode           int64
+demo_age_5_17     int64
+demo_age_17_      int64
+dtype: object
+
+--- HEAD ---
+         date           state    district  pincode  demo_age_5_17  demo_age_17_
+0  01-03-2025   Uttar Pradesh   Gorakhpur   273213             49           529
+1  01-03-2025  Andhra Pradesh    Chittoor   517132             22           375
+2  01-03-2025         Gujarat      Rajkot   360006             65           765
+3  01-03-2025  Andhra Pradesh  Srikakulam   532484             24           314
+4  01-03-2025       Rajasthan     Udaipur   313801             45           785
+
+--- DESCRIBE ---
+            pincode  demo_age_5_17  demo_age_17_
+count  2.071700e+06   2.071700e+06  2.071700e+06
+mean   5.278318e+05   2.347552e+00  2.144701e+01
+std    1.972933e+05   1.490355e+01  1.252498e+02
+min    1.000000e+05   0.000000e+00  0.000000e+00
+25%    3.964690e+05   0.000000e+00  2.000000e+00
+50%    5.243220e+05   1.000000e+00  6.000000e+00
+75%    6.955070e+05   2.000000e+00  1.500000e+01
+max    8.554560e+05   2.690000e+03  1.616600e+04

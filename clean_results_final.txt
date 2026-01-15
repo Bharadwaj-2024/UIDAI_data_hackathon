@@ -1,0 +1,25 @@
+Removed 473601 duplicate rows (22.9%)
+Rows after state cleaning: 1598078
+True Total Volume: 36597535
+True Child Ratio: 9.83%
+True Anomaly Count (>4 sigma): 7314
+Top 5 True Anomalies:
+              date  ...  total
+1159562 2025-06-01  ...  16942
+4136    2025-07-01  ...  16130
+414591  2025-04-01  ...  16094
+3882    2025-06-01  ...  15690
+418317  2025-03-01  ...  15388
+
+[5 rows x 4 columns]
+
+Most Consistent Pincode (Days Active): 372 (Max possible ~300)
+
+Avg Updates per Pincode-Day by State (Efficiency/Load):
+state
+Delhi            120.216464
+Chhattisgarh      52.091439
+Bihar             48.817988
+Uttar Pradesh     48.807934
+Manipur           40.630571
+Name: total, dtype: float64
